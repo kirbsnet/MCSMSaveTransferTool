@@ -26,4 +26,5 @@ python3 MCSMSaveTransferTool.py --s1 /path/to/S1_decrypted --s1-slot 4 --s2 /pat
 ```
 *Pass `--no-zip` if you do not want an automatic archive created.*
 
+
 ## This tool was created with AI. The tool was confirmed working by humans, and most likely will work on your save files. It makes a backup before doing any editing and if there are any bugs, feel free to make a bug report.
