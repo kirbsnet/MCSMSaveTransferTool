@@ -18,9 +18,13 @@ Run with no arguments to launch the graphical interface:
 python3 MCSMSaveTransferTool.py
 ```
 0. If you are **restoring**, click the restore mode button before proceeding.
+
 1a. Select your decrypted **Season 1** and **Season 2** (must have at least one saved game slot) save folder and choose the source slot (`1–4`).
+
 1b. If you are **restoring**, only select the **Season 2** and **.bak** file.
+
 2a. Click **Convert & Inject**. A backup (`.bak`) is saved *outside* your Season 2 folder, and a clean `<folder>_patched.zip` is generated automatically.
+
 2b. If you are **restoring**, click **Restore Backup to S2**.
 
 ### CLI Mode (not reccommended) for injecting
